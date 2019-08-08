@@ -1,20 +1,3 @@
-
-<brief introduction>
-</brief introduction>
-
-## General Tools
-
-clipit - a clipboard manager:
-* Installation: `sudo apt install clipit`
-* Usage:
-
-<installation>
-    
-</installation>
-<usage>
-    
-</usage>
-
 {{pp-protected|small=yes}}
 {{short description|2019 film directed by Quentin Tarantino}}
 {{Use American English|date=August 2019}}
