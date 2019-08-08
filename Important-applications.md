@@ -1,6 +1,6 @@
 ## General Tools
 
-### clipit - a clipboard manager:
+### clipit - a clipboard manager
 
 **Installation**:
 
@@ -28,3 +28,23 @@ You can control many things using this app. Some of theme are:
 5. etc.
 
 
+### htop - task manager
+
+**Installation**:
+
+`sudo apt install htop`
+
+
+### meld - text melding tool
+
+**Installation**:
+
+`sudo apt install meld`
+
+
+
+### Git - version control
+
+**Installation**:
+
+`sudo apt install git`
