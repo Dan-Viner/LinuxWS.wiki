@@ -1,13 +1,9 @@
-
-<brief introduction>
-</brief introduction>
-
 ## General Tools
 
-clipit - a clipboard manager:
-* Installation: `sudo apt install clipit`
-* Usage:
-* * 123
+### clipit - a clipboard manager:
+_Installation_: `sudo apt install clipit`
+_Usage_:
+
 
 <installation>
     
